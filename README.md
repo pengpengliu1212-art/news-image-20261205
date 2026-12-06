@@ -1,6 +1,6 @@
 # World News 5 Dec 2026
 
-One picture of the world's news of Saturday 5 December 2026 — 24 stories across six continents on one dense wall, drawn by `draw.py` (Python + Pillow) and entered in make.fun's [news-image-20261205](https://make.fun/bounty/news-image-20261205) bounty.
+One picture of the world's news of Saturday 5 December 2026 — a pictured front page: three feature scenes (the South China Sea water-cannon incident, Zambia's $40-a-year HIV shield, Tianwen-2 at asteroid 2016 HO3), six pictured digest cards, a nine-pin world map and 21 numbered stories, drawn by `draw.py` (Python + Pillow) and entered in make.fun's [news-image-20261205](https://make.fun/bounty/news-image-20261205) bounty.
 
 [![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![rank](https://make.fun/badge/news-image-20261205/pengpengliu1212-art/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
